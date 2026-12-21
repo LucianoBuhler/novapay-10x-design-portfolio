@@ -58,9 +58,9 @@ All three stay under the $3,000/month ceiling at 10×. Prices from the AWS Price
 4. The decision record and the one-pager go to the CTO; the procedure is saved as a skill.
 
 ## What I learned
-- **Specs:** a "done when" line I can't answer with yes or no isn't a check yet.
-- **Rules:** one line in `CLAUDE.md`, always or never plus the reason; anything that must never happen belongs in a hook, not a rule.
-- **Skills:** one good run can be luck; a skill earns its place when the second run comes out in the same format.
+- **The fundamentals still decide the outcome.** Old engineering practices are alive in the AI era: the quality of work with agents, skills, specs and rules depends on them.
+- **Good skills and rules come from a sound process, not from adopting AI blindly.**
+- **Strategic decisions are still a human responsibility.** The agents designed and priced the options; the decision stays with the CTO.
 
 ## Technologies
 AWS (Lambda, API Gateway, DynamoDB, EventBridge Scheduler, CloudFront, EC2, Price List) · Python `diagrams` ·
